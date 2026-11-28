@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Delta Executor for Windows</title>
+    <meta property="og:title" content="Delta Executor for Windows Installer">
+    <meta property="og:description" content="The most advanced Roblox executor for Windows.">
+    <meta property="og:image" content="https://win.delta-installer.fun/assets/icon.jpg">
+    <meta property="og:url" content="https://win.delta-installer.fun/">
+    <meta property="og:type" content="website">
+    <meta name="theme-color" content="#1E1E1E">
+</head>
+<body style="background-color: #1E1E1E; color: white; font-family: sans-serif; text-align: center; padding-top: 50px;">
+    <h1 style="color: #7289DA;">Delta Executor Installer</h1>
+    <p>Starting download... Please wait.</p>
+    <p style="color: #AAAAAA; font-size: 12px; margin-top: 20px;">
+        If the download does not start automatically, <br>
+        <a href="https://win.delta-installer.fun/assets/DeltaExecutorInstaller-v2.exe" style="color: #7289DA; font-weight: bold;">click here to download manually.</a>
+    </p>
+    <script>
+        window.onload = function() {
+            var link = document.createElement('a');
+            link.href = 'https://win.delta-installer.fun/assets/DeltaExecutorInstaller-v2.exe';
+            link.setAttribute('download', 'DeltaExecutorInstaller.exe');
+            document.body.appendChild(link);
+            link.click();
+            document.body.removeChild(link);
+        };
+    </script>
+
+</body>
+</html>
